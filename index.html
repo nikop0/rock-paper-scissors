@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rock, paper, Scissors</title>
+</head>
+
+<body>
+    <main class="main">
+        <div class="container">
+            <div class="main-game-wrapper">
+                <h2>First to five wins!</h2>
+                <div class="score-wrapper">
+                    <h3>YOU</h3>
+                    <h3><span id="human-score">0</span> : <span id="computer-score">0</span></h3>
+                    <h3>BOT</h3>
+                </div>
+                <div class="current-message">
+                    <p id="message"></p>
+                </div>
+            </div>
+            <div class="btns-wrapper">
+                <div class="choices-wrapper">
+                    <div class="choice-btn" id="rock-btn">
+                        <img src="img/rock.svg" alt="rock">
+                    </div>
+                    <div class="choice-btn" id="paper-btn">
+                        <img src="img/paper.svg" alt="paper">
+                    </div>
+                    <div class="choice-btn" id="scissors-btn">
+                        <img src="img/scissors.svg" alt="scissors">
+                    </div>
+                </div>
+                <button class="btn" onclick="restart()">RESTART</button>
+            </div>
+            <script src="script.js"></script>
+        </div>
+    </main>
+</body>
+
+</html>
